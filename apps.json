@@ -1,0 +1,33 @@
+{
+  "name": "GlassRip Source",
+  "identifier": "com.local.glassrip.source",
+  "sourceURL": "https://raw.githubusercontent.com/unrealspinx/glassrip-source/main/apps.json",
+  "iconURL": "https://raw.githubusercontent.com/unrealspinx/glassrip-source/main/icon.png",
+  "apps": [
+    {
+      "name": "GlassRip",
+      "bundleIdentifier": "com.local.glassrip",
+      "developerName": "unrealspinx",
+      "subtitle": "Offline listening",
+      "localizedDescription": "Personal audio backup for offline listening. Requires the GlassRip server running on your computer.",
+      "iconURL": "https://raw.githubusercontent.com/unrealspinx/glassrip-source/main/icon.png",
+      "tintColor": "#5A6EF0",
+      "version": "1.0",
+      "versionDate": "2026-12-25T20:45:27Z",
+      "versionDescription": "Connection and download status now appears at the top.",
+      "downloadURL": "https://github.com/unrealspinx/glassrip-source/releases/download/v1.0/GlassRip-unsigned.ipa",
+      "size": 105162,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-25T20:45:27Z",
+          "localizedDescription": "Connection and download status now appears at the top.",
+          "downloadURL": "https://github.com/unrealspinx/glassrip-source/releases/download/v1.0/GlassRip-unsigned.ipa",
+          "size": 105162,
+          "minOSVersion": "26.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
