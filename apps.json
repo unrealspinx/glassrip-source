@@ -12,12 +12,20 @@
       "localizedDescription": "Personal audio backup for offline listening. Requires the GlassRip server running on your computer.",
       "iconURL": "https://raw.githubusercontent.com/unrealspinx/glassrip-source/main/icon.png",
       "tintColor": "#5A6EF0",
-      "version": "1.0",
-      "versionDate": "2026-12-25T20:45:27Z",
-      "versionDescription": "Connection and download status now appears at the top.",
-      "downloadURL": "https://github.com/unrealspinx/glassrip-source/releases/download/v1.0/GlassRip-unsigned.ipa",
-      "size": 105162,
+      "version": "1.1",
+      "versionDate": "2026-12-25T21:54:52Z",
+      "versionDescription": "Artwork, synced lyrics and a new player. Fixes Spotify downloads. Works with the GlassRip server 1.1 and its Windows tray utility.",
+      "downloadURL": "https://github.com/unrealspinx/glassrip-source/releases/download/v1.1/GlassRip-unsigned.ipa",
+      "size": 308476,
       "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-25T21:54:52Z",
+          "localizedDescription": "Artwork, synced lyrics and a new player. Fixes Spotify downloads. Works with the GlassRip server 1.1 and its Windows tray utility.",
+          "downloadURL": "https://github.com/unrealspinx/glassrip-source/releases/download/v1.1/GlassRip-unsigned.ipa",
+          "size": 308476,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.0",
           "date": "2026-12-25T20:45:27Z",
